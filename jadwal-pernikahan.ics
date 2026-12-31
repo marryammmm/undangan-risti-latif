@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Syarifah dan Abdul//Undangan//ID
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270110-02@syarifah-abdul.local
+DTSTAMP:20261231T000000Z
+DTSTART:20270110T020000Z
+SUMMARY:Akad Nikah — Syarifah Ristiani Al Qadrie & Abdul Latif
+LOCATION:Jalan Adisucipto\, Gg. Pelangi No. 24A\, Desa Arang Limbung\,
+ Kecamatan Sungai Raya
+END:VEVENT
+BEGIN:VEVENT
+UID:20270110-06@syarifah-abdul.local
+DTSTAMP:20261231T000000Z
+DTSTART:20270110T060000Z
+SUMMARY:Resepsi — Syarifah Ristiani Al Qadrie & Abdul Latif
+LOCATION:Jalan Adisucipto\, Gg. Pelangi No. 24A\, Desa Arang Limbung\,
+ Kecamatan Sungai Raya
+END:VEVENT
+END:VCALENDAR
